@@ -37,7 +37,5 @@ Legend remains untranslated. It is a record/summary of events that you've experi
 
 If you are having trouble with the installation or would like to report mistranslated/incomprehensible text, feel free to DM me on Discord@`.velvetcakes1`
 
-#### Story Updated for Game Version     : 1.0.6001.0
-#### Last Updated                      : 17/11/2026
-
-[def]: assets/Screenshot1.png
+#### Story Updated for Game Version     : 1.0.6001.2
+#### Last Updated                      : 28/11/2026
