@@ -10,7 +10,7 @@ These are included in this repository and you do not need to download them separ
 
 - BepInEx [Click Here](https://github.com/BepInEx/BepInEx)
 
-- XUnity.AutoTranslator - [Click Here](https://github.com/bbepis/XUnity.AutoTranslator)
+- XUnity.AutoTranslator [Click Here](https://github.com/bbepis/XUnity.AutoTranslator)
 
 ## Installation
 
@@ -37,5 +37,5 @@ Legend remains untranslated. It is a record/summary of events that you've experi
 
 If you are having trouble with the installation or would like to report mistranslated/incomprehensible text, feel free to DM me on Discord@`.velvetcakes1`
 
-#### Story Updated for Game Version     : 1.0.6001.3
-#### Last Updated                      : 08/12/2026
+#### Story Updated for Game Version     : 1.0.6001.5
+#### Last Updated                      : 19/12/2026
